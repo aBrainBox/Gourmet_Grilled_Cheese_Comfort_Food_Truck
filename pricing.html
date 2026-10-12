@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..900&family=Plus+Jakarta+Sans:wght@400..800&family=Space+Mono:wght@400;700&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -50,11 +50,12 @@
         <div class="header-actions">
             <div class="header-icons">
                 <button class="header-icon rtl-toggle" aria-label="Toggle RTL">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                        <path d="M4 12h16" />
-                        <path d="M4 12l4 4" />
-                        <path d="M4 12l4-4" />
-                        <path d="m20 18-4 4-4-4" />
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M10 4v11" />
+                        <path d="M14 4v11" />
+                        <path d="M18 4H10a4 4 0 0 0 0 8h8" />
+                        <path d="M8 19H2" />
+                        <path d="M5 16l-3 3 3 3" />
                     </svg>
                 </button>
                 <button class="header-icon theme-toggle" aria-label="Switch to Dark Mode" title="Switch to Dark Mode">
@@ -167,12 +168,214 @@
                 </div>
             </div>
 
-            <!-- Additional Catering Info -->
-            <div style="margin-top:5rem; background:var(--bg-surface); padding:3rem; border-radius:var(--radius-lg); text-align:center; box-shadow:var(--shadow-float);">
-                <h3 style="color:var(--color-primary); font-family:var(--font-mono); text-transform:uppercase; letter-spacing:0.15em; margin-bottom:0.5rem;">Custom Requests?</h3>
-                <h2 style="font-size:clamp(1.8rem, 3.5vw, 2.5rem); margin-bottom:1rem;">Need A Custom Menu For 200+ Guests?</h2>
-                <p style="max-width:650px; margin:0 auto 2rem; color:var(--text-muted); line-height:1.7;">We love tailoring menus for film sets, sports tournaments, campus festivals, and neighborhood block parties. Reach out via our booking form with your date and head count.</p>
-                <a href="contact.html" class="btn-primary">Submit Booking Enquiry</a>
+        </section>
+
+        <!-- SECTION: CATERING & PRIVATE EVENTS -->
+        <section id="catering-private-events" class="paper-texture" style="background:var(--bg-surface); padding: 5.5rem 2rem; border-top: 1px solid rgba(211,84,0,0.1); border-bottom: 1px solid rgba(211,84,0,0.1);">
+            <div style="max-width: 1200px; margin: 0 auto;">
+                <div style="text-align: center; margin-bottom: 3.5rem;" class="stagger-container">
+                    <span class="section-kicker">Mobile Kitchen &amp; Event Solutions</span>
+                    <h2 class="section-title">Catering &amp; Private Events</h2>
+                    <p class="section-subtitle">Whether parked at a downtown wedding venue, corporate courtyard, or backyard birthday, our mobile kitchen brings hot artisan melts, live flat-top sizzle, and seamless service to events of any size.</p>
+                </div>
+
+                <div class="catering-events-grid stagger-container">
+                    <!-- Event 1 -->
+                    <div class="catering-event-card stagger-item">
+                        <div class="catering-event-img-wrap">
+                            <img src="assets/images/catering_party_box.jpg" alt="Corporate &amp; Office Melt Catering" class="catering-event-img">
+                            <span class="catering-event-badge">Express Service</span>
+                        </div>
+                        <div class="catering-event-body">
+                            <h3 class="catering-event-title">Corporate Lunches &amp; Office Drops</h3>
+                            <span class="catering-event-capacity">👥 20 to 500+ Guests • Drop-off or Live Window</span>
+                            <p class="catering-event-desc">Ditch the boring cold sandwiches. We deliver insulated, piping hot gourmet grilled cheese boxes paired with fresh tomato bisque cups directly to your boardroom or company campus.</p>
+                            <ul class="catering-event-perks">
+                                <li>Custom packaged combo boxes with napkins &amp; cutlery</li>
+                                <li>Individually labeled dietary options (GF, Veg, Vegan)</li>
+                                <li>On-time delivery guarantee across the metro area</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="catering-event-card stagger-item">
+                        <div class="catering-event-img-wrap">
+                            <img src="assets/images/truffle_bacon_melt.jpg" alt="Weddings &amp; Late-Night Food Truck" class="catering-event-img">
+                            <span class="catering-event-badge">Couple Favorite</span>
+                        </div>
+                        <div class="catering-event-body">
+                            <h3 class="catering-event-title">Weddings &amp; Late-Night Comfort Bars</h3>
+                            <span class="catering-event-capacity">👥 50 to 300+ Guests • 2 to 3 Hour Service Window</span>
+                            <p class="catering-event-desc">Surprise your wedding guests with an unforgettable late-night food truck window. Sizzling Truffle Bacon Gouda melts, tomato soup shooters, and garlic herb tots as the ultimate post-dancing fuel.</p>
+                            <ul class="catering-event-perks">
+                                <li>Custom printed chalkboard menus with couple's names</li>
+                                <li>Complimentary tasting session for weddings with 75+ guests</li>
+                                <li>Bespoke mini dessert melts (Nutella Marshmallow Brioche)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="catering-event-card stagger-item">
+                        <div class="catering-event-img-wrap">
+                            <img src="assets/images/food_truck_exterior.jpg" alt="Private Parties &amp; Birthday Bashes" class="catering-event-img">
+                            <span class="catering-event-badge">Full Truck Experience</span>
+                        </div>
+                        <div class="catering-event-body">
+                            <h3 class="catering-event-title">Private Parties, Birthdays &amp; Block Bashes</h3>
+                            <span class="catering-event-capacity">👥 30 to 150 Guests • Backyard &amp; Venue Parking</span>
+                            <p class="catering-event-desc">Bring festival energy to your milestone celebration. Our self-contained yellow retro food truck pulls right into your driveway or venue with onboard power, smiling chefs, and fresh-pressed melts.</p>
+                            <ul class="catering-event-perks">
+                                <li>No kitchen access needed — we bring generator &amp; prep</li>
+                                <li>Kid-friendly classic gold melts &amp; mac bites</li>
+                                <li>100% compostable serviceware and zero-waste cleanup</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Event 4 -->
+                    <div class="catering-event-card stagger-item">
+                        <div class="catering-event-img-wrap">
+                            <img src="assets/images/griddle_sizzle_melt.jpg" alt="Festivals &amp; Tournaments Catering" class="catering-event-img">
+                            <span class="catering-event-badge">High Volume</span>
+                        </div>
+                        <div class="catering-event-body">
+                            <h3 class="catering-event-title">Festivals, Tournaments &amp; Community Rallies</h3>
+                            <span class="catering-event-capacity">👥 100 to 1,000+ Guests • Continuous Rapid Service</span>
+                            <p class="catering-event-desc">Engineered for intense crowd rushes. Our dual commercial flat-top griddles can turn out over 120 artisan melts per hour with speedy order-ahead mobile coordination.</p>
+                            <ul class="catering-event-perks">
+                                <li>Fast 60-second window turnaround keeps lines moving</li>
+                                <li>Multi-terminal contactless digital POS checkout</li>
+                                <li>Fully certified, health-inspected &amp; insured food truck</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: CUSTOM CATERING MENUS -->
+        <section id="custom-catering-menus" style="background:var(--bg-primary); padding: 5.5rem 2rem;">
+            <div style="max-width: 1200px; margin: 0 auto;">
+                <div style="text-align: center; margin-bottom: 3.5rem;" class="stagger-container">
+                    <span class="section-kicker">Interactive Stations &amp; Pairings</span>
+                    <h2 class="section-title">Custom Catering Menus</h2>
+                    <p class="section-subtitle">Tailor every bite to your guests' tastebuds. Choose from curated signature melt boards, interactive soup dipper bars, loaded comfort sides, and sweet dessert finishes.</p>
+                </div>
+
+                <div class="catering-menu-grid stagger-container">
+                    <!-- Station 1 -->
+                    <div class="catering-menu-card stagger-item">
+                        <img src="assets/images/hero_grilled_cheese.jpg" alt="Signature Sourdough Melt Board" class="catering-menu-img">
+                        <div class="catering-menu-body">
+                            <span class="catering-menu-station">Station 1 • Main Melts</span>
+                            <h3 class="catering-menu-title">Signature Melt Board</h3>
+                            <ul class="catering-menu-items">
+                                <li>
+                                    <strong>Truffle Bacon Mac Melt</strong>
+                                    Smoked Gouda, aged cheddar, creamy macaroni, and white truffle oil on sourdough.
+                                </li>
+                                <li>
+                                    <strong>Pesto Caprese Melt (Veg)</strong>
+                                    Buffalo mozzarella, ripe vine tomatoes, nut-free sweet basil pesto, and balsamic glaze.
+                                </li>
+                                <li>
+                                    <strong>Smoked Brisket &amp; Jalapeño</strong>
+                                    14-hour slow brisket, sharp cheddar, pickled jalapeños, and sweet barbecue drizzle.
+                                </li>
+                                <li>
+                                    <strong>Classic 4-Cheese Gold</strong>
+                                    Sharp Vermont cheddar, Swiss Gruyère, Fontina, and Havarti on buttered sourdough.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Station 2 -->
+                    <div class="catering-menu-card stagger-item">
+                        <img src="assets/images/roasted_tomato_bisque_cup.jpg" alt="Interactive Dipper &amp; Soup Bar" class="catering-menu-img">
+                        <div class="catering-menu-body">
+                            <span class="catering-menu-station">Station 2 • Warm Dips</span>
+                            <h3 class="catering-menu-title">Interactive Dipper Bar</h3>
+                            <ul class="catering-menu-items">
+                                <li>
+                                    <strong>6-Hour Roasted Roma Tomato Bisque</strong>
+                                    Simmered with sweet basil, sweet cream, and garlic crouton dust.
+                                </li>
+                                <li>
+                                    <strong>Molten Cheddar &amp; Ale Dip</strong>
+                                    Sharp Wisconsin cheddar melted with local craft amber beer and smoked paprika.
+                                </li>
+                                <li>
+                                    <strong>Truffle Garlic Herb Fondue</strong>
+                                    Creamy Gruyère and parmesan fondue infused with white truffle olive oil.
+                                </li>
+                                <li>
+                                    <strong>Sweet Onion &amp; Bacon Marmalade</strong>
+                                    Slow-caramelized sweet Vidalia onions with applewood smoked bacon jam.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Station 3 -->
+                    <div class="catering-menu-card stagger-item">
+                        <img src="assets/images/garlic_parmesan_tots.jpg" alt="Sides, Drinks &amp; Sweet Melts" class="catering-menu-img">
+                        <div class="catering-menu-body">
+                            <span class="catering-menu-station">Station 3 • Sides &amp; Sweets</span>
+                            <h3 class="catering-menu-title">Loaded Sides &amp; Sweets</h3>
+                            <ul class="catering-menu-items">
+                                <li>
+                                    <strong>Crispy Garlic Herb Russet Tots</strong>
+                                    Tossed hot in melted garlic butter, fresh parsley, and aged shaved parmesan.
+                                </li>
+                                <li>
+                                    <strong>Fried Four-Cheese Mac Bites</strong>
+                                    Crispy golden panko-crusted macaroni bites served with house spiced ranch dip.
+                                </li>
+                                <li>
+                                    <strong>Nutella Marshmallow Brioche Melt</strong>
+                                    Buttery brioche pressed golden with molten hazelnut spread and toasted fluff.
+                                </li>
+                                <li>
+                                    <strong>Craft Lemonades &amp; Botanical Teas</strong>
+                                    House-squeezed lavender lemonade and iced blackberry mint black tea.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dietary Inclusion Callout -->
+                <div class="dietary-callout-box stagger-item">
+                    <div style="font-size:2.5rem; flex-shrink:0;">🌿</div>
+                    <div>
+                        <h4 style="font-family:var(--font-display); font-size:1.15rem; color:var(--text-ink); margin-bottom:0.35rem;">100% Dietary Flexible &amp; Transparent</h4>
+                        <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.6; margin:0;">Every custom catering menu can be crafted with gluten-free artisanal sourdough, dairy-free vegan cheeses, and nut-free certified ingredients. All event dishes are clearly labeled so every guest can indulge worry-free.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAIN CTA SECTION: BOOK OUR FOOD TRUCK -->
+        <section id="book-our-food-truck" class="cta-banner z-2" style="margin-top: 0;">
+            <div class="cta-banner-bg"></div>
+            <div class="stagger-container" style="max-width:850px; margin:0 auto; position:relative; z-index:2;">
+                <span class="section-kicker" style="color:var(--color-primary-light);">Reserve The Mobile Kitchen</span>
+                <h2 class="stagger-item section-title" style="color:var(--text-invert); margin-top:0.5rem; font-size:clamp(2rem, 4vw, 3rem);">Ready to Book Our Food Truck for Your Event?</h2>
+                <p class="stagger-item section-subtitle" style="color:rgba(255,255,255,0.9); margin-bottom:2.5rem;">Prime weekend dates fill up quickly, especially during spring and autumn wedding seasons. Submit your event date and head count, and our dedicated catering manager will respond with a tailored menu proposal within 24 hours.</p>
+                <div style="display:flex; gap:1.25rem; justify-content:center; flex-wrap:wrap; margin-bottom:3rem;">
+                    <a href="contact.html" class="btn-primary stagger-item" style="font-size:1.1rem; padding:1.1rem 2.8rem; background:#FFFFFF; color:var(--color-primary); box-shadow:0 8px 24px rgba(0,0,0,0.3);">Book Our Food Truck</a>
+                    <a href="tel:+15556358900" class="btn-secondary stagger-item" style="font-size:1.05rem; padding:1.1rem 2.2rem; border-color:#FFFFFF; color:#FFFFFF;">Direct Line: (555) 635-8900</a>
+                </div>
+
+                <!-- Trust Badges -->
+                <div style="display:flex; justify-content:center; gap:2.5rem; flex-wrap:wrap; border-top:1px solid rgba(255,255,255,0.2); padding-top:2rem; font-size:0.9rem; color:rgba(255,255,255,0.85); font-family:var(--font-mono);">
+                    <span>⚡ 24-Hour Date Availability Check</span>
+                    <span>🧀 Custom Tasting For Weddings (75+ Guests)</span>
+                    <span>🔒 Rain-or-Shine Weather-Ready Truck</span>
+                </div>
             </div>
         </section>
     </main>
@@ -233,29 +436,29 @@
         <div class="footer-bottom">
             <p>&copy; 2026 MELTY — Gourmet Grilled Cheese &amp; Comfort Food Truck. All rights reserved.</p>
             <div class="social-icons">
-                <a href="#" class="social-icon social-facebook" aria-label="Facebook">
-                    <svg viewBox="0 0 24 24">
-                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon social-facebook" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M13.397 20.997v-8.196h2.765l.411-3.209h-3.176V7.548c0-.926.258-1.56 1.587-1.56h1.684V3.127A22.336 22.336 0 0 0 14.201 3c-2.444 0-4.122 1.492-4.122 4.231v2.355H7.332v3.209h2.753v8.196h3.312z" />
                     </svg>
                 </a>
-                <a href="#" class="social-icon social-instagram" aria-label="Instagram">
-                    <svg viewBox="0 0 24 24">
-                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon social-instagram" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
                     </svg>
                 </a>
-                <a href="#" class="social-icon social-twitter" aria-label="Twitter">
-                    <svg viewBox="0 0 24 24">
-                        <path d="M4 4l16 16M4 20L20 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                            fill="none" />
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-icon social-twitter" aria-label="X (formerly Twitter)">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                     </svg>
                 </a>
-                <a href="#" class="social-icon social-linkedin" aria-label="LinkedIn">
-                    <svg viewBox="0 0 24 24">
-                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                        <rect x="2" y="9" width="4" height="12" />
-                        <circle cx="4" cy="4" r="2" />
+                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon social-tiktok" aria-label="TikTok">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.86 4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.52 4.89 4.89 0 0 1-2-4z" />
+                    </svg>
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon social-youtube" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.377.55a3.016 3.016 0 0 0-2.122 2.136C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.55 9.376.55 9.376.55s7.505 0 9.377-.55a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
                     </svg>
                 </a>
             </div>

@@ -74,8 +74,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // 4. Scroll Stagger Animation (Anti-Gravity)
     const observerOptions = {
         root: null,
-        rootMargin: '0px',
-        threshold: 0.15
+        rootMargin: '50px 0px 50px 0px',
+        threshold: 0.05
     };
 
     const staggerObserver = new IntersectionObserver((entries, observer) => {
