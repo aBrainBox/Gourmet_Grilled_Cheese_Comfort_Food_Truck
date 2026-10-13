@@ -44,19 +44,38 @@
             <a href="about.html">Our Story</a>
             <a href="journal.html">Dispatch</a>
             <a href="contact.html" class="active">Contact</a>
-            <a href="contact.html" class="mobile-only btn-secondary">Booking Enquiry</a>
+
+            <!-- Mobile Menu Actions (Shown on Mobile, Tab & 1024px) -->
+            <div class="mobile-menu-actions">
+                <div class="mobile-menu-toggles">
+                    <button class="header-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle Right-to-Left Layout">
+                        <span class="rtl-text">RTL</span>
+                    </button>
+                    <button class="header-icon theme-toggle" aria-label="Switch to Dark Mode" title="Switch to Dark Mode">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2" />
+                            <path d="M12 20v2" />
+                            <path d="m4.93 4.93 1.41 1.41" />
+                            <path d="m17.66 17.66 1.41 1.41" />
+                            <path d="M2 12h2" />
+                            <path d="M20 12h2" />
+                            <path d="m6.34 17.66-1.41 1.41" />
+                            <path d="m19.07 4.93-1.41 1.41" />
+                        </svg>
+                        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                    </button>
+                </div>
+                <a href="contact.html" class="mobile-menu-booking">Booking Enquiry</a>
+            </div>
         </nav>
 
         <div class="header-actions">
             <div class="header-icons">
-                <button class="header-icon rtl-toggle" aria-label="Toggle RTL">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M10 4v11" />
-                        <path d="M14 4v11" />
-                        <path d="M18 4H10a4 4 0 0 0 0 8h8" />
-                        <path d="M8 19H2" />
-                        <path d="M5 16l-3 3 3 3" />
-                    </svg>
+                <button class="header-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle Right-to-Left Layout">
+                    <span class="rtl-text">RTL</span>
                 </button>
                 <button class="header-icon theme-toggle" aria-label="Switch to Dark Mode" title="Switch to Dark Mode">
                     <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -104,7 +123,7 @@
                 </div>
                 <div class="page-header-media">
                     <div class="page-header-img-wrap">
-                        <img src="assets/images/food_truck_exterior.jpg" alt="Book The Melty Food Truck" class="page-header-img">
+                        <img src="assets/images/contact_booking_truck.jpg" alt="Book The Melty Food Truck" class="page-header-img">
                     </div>
                     <div class="hero-floating-badge">
                         <div class="floating-badge-icon">⚡</div>
@@ -265,6 +284,73 @@
                                 <span class="contact-social-label">YouTube</span>
                             </a>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section (Req #18) -->
+        <section class="faq-section paper-texture" style="background:var(--bg-surface); padding: 5rem 2rem 6rem; border-top: 1px solid var(--border-color);">
+            <div style="max-width: 1100px; margin: 0 auto;">
+                <div style="text-align: center; margin-bottom: 3.5rem;" class="stagger-container">
+                    <span class="section-kicker" style="color:var(--color-primary); font-family:var(--font-mono); font-size:0.9rem; text-transform:uppercase; letter-spacing:0.15em;">Got Questions? We Have Answers</span>
+                    <h2 style="font-family:var(--font-display); font-size:clamp(2rem, 3.5vw, 2.75rem); margin: 0.5rem 0 1rem; color:var(--text-ink);">Frequently Asked Questions</h2>
+                    <p style="color:var(--text-muted); max-width:620px; margin: 0 auto; line-height:1.6;">Everything you need to know about booking our gourmet food truck for weddings, office lunches, and neighborhood festivals.</p>
+                </div>
+
+                <div class="faq-grid">
+                    <!-- FAQ 1 -->
+                    <div class="faq-card">
+                        <div class="faq-question">
+                            <span class="faq-icon">🗓️</span>
+                            <h4>How far in advance should we book?</h4>
+                        </div>
+                        <p class="faq-answer">We recommend reserving 3 to 6 months in advance for peak weekend wedding and festival dates (May through October). For weekday corporate lunches and private celebrations, 2 to 4 weeks notice is usually plenty of time.</p>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-card">
+                        <div class="faq-question">
+                            <span class="faq-icon">⏱️</span>
+                            <h4>How many guests can the truck serve per hour?</h4>
+                        </div>
+                        <p class="faq-answer">With our dual commercial chrome griddles and rapid station assembly, we comfortably serve 120 to 150 hot handcrafted melts per hour. For high-volume festivals, we can scale up to 200+ portions hourly with expedited combo lineups.</p>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-card">
+                        <div class="faq-question">
+                            <span class="faq-icon">💰</span>
+                            <h4>What are your minimum booking requirements?</h4>
+                        </div>
+                        <p class="faq-answer">Our weekday catering minimum starts at $950 (covering roughly 40–50 guests), while peak weekend evening events require a $1,400 minimum food spend. Packages include 2 hours of live on-site service and compostable tableware.</p>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="faq-card">
+                        <div class="faq-question">
+                            <span class="faq-icon">🌱</span>
+                            <h4>Do you offer vegan, GF, or dietary options?</h4>
+                        </div>
+                        <p class="faq-answer">Yes! We maintain dedicated griddle sections with certified gluten-free country sourdough, artisan dairy-free cashew mozzarella and cheddar, and allergen-safe nut-free soup preparations so everyone can indulge safely.</p>
+                    </div>
+
+                    <!-- FAQ 5 -->
+                    <div class="faq-card">
+                        <div class="faq-question">
+                            <span class="faq-icon">⚡</span>
+                            <h4>What site space and power does the truck require?</h4>
+                        </div>
+                        <p class="faq-answer">Our rig measures 22 feet long by 8.5 feet wide and requires level ground with 12 feet of overhead clearance. We are 100% self-powered with whisper-quiet clean inverters and fresh water tanks—no venue hookups needed!</p>
+                    </div>
+
+                    <!-- FAQ 6 -->
+                    <div class="faq-card">
+                        <div class="faq-question">
+                            <span class="faq-icon">☔</span>
+                            <h4>What happens if it rains on our event day?</h4>
+                        </div>
+                        <p class="faq-answer">The MELTY food truck is completely weatherized! We feature hydraulic waterproof guest service awnings and radiant window heating lamps. Unless severe travel hazards occur, we serve hot and sizzling rain or shine.</p>
                     </div>
                 </div>
             </div>

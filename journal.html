@@ -171,19 +171,38 @@
             <a href="about.html">Our Story</a>
             <a href="journal.html" class="active">Dispatch</a>
             <a href="contact.html">Contact</a>
-            <a href="contact.html" class="mobile-only btn-secondary">Booking Enquiry</a>
+
+            <!-- Mobile Menu Actions (Shown on Mobile, Tab & 1024px) -->
+            <div class="mobile-menu-actions">
+                <div class="mobile-menu-toggles">
+                    <button class="header-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle Right-to-Left Layout">
+                        <span class="rtl-text">RTL</span>
+                    </button>
+                    <button class="header-icon theme-toggle" aria-label="Switch to Dark Mode" title="Switch to Dark Mode">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2" />
+                            <path d="M12 20v2" />
+                            <path d="m4.93 4.93 1.41 1.41" />
+                            <path d="m17.66 17.66 1.41 1.41" />
+                            <path d="M2 12h2" />
+                            <path d="M20 12h2" />
+                            <path d="m6.34 17.66-1.41 1.41" />
+                            <path d="m19.07 4.93-1.41 1.41" />
+                        </svg>
+                        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                    </button>
+                </div>
+                <a href="contact.html" class="mobile-menu-booking">Booking Enquiry</a>
+            </div>
         </nav>
 
         <div class="header-actions">
             <div class="header-icons">
-                <button class="header-icon rtl-toggle" aria-label="Toggle RTL">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M10 4v11" />
-                        <path d="M14 4v11" />
-                        <path d="M18 4H10a4 4 0 0 0 0 8h8" />
-                        <path d="M8 19H2" />
-                        <path d="M5 16l-3 3 3 3" />
-                    </svg>
+                <button class="header-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle Right-to-Left Layout">
+                    <span class="rtl-text">RTL</span>
                 </button>
                 <button class="header-icon theme-toggle" aria-label="Switch to Dark Mode" title="Switch to Dark Mode">
                     <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -231,7 +250,7 @@
                 </div>
                 <div class="page-header-media">
                     <div class="page-header-img-wrap">
-                        <img src="assets/images/food_truck_exterior.jpg" alt="The Melty Food Truck On The Road" class="page-header-img">
+                        <img src="assets/images/dispatch_truck_road.jpg" alt="The Melty Food Truck On The Road" class="page-header-img">
                     </div>
                     <div class="hero-floating-badge">
                         <div class="floating-badge-icon">📰</div>

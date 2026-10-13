@@ -222,19 +222,38 @@
             <a href="about.html" class="active">Our Story</a>
             <a href="journal.html">Dispatch</a>
             <a href="contact.html">Contact</a>
-            <a href="contact.html" class="mobile-only btn-secondary">Booking Enquiry</a>
+
+            <!-- Mobile Menu Actions (Shown on Mobile, Tab & 1024px) -->
+            <div class="mobile-menu-actions">
+                <div class="mobile-menu-toggles">
+                    <button class="header-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle Right-to-Left Layout">
+                        <span class="rtl-text">RTL</span>
+                    </button>
+                    <button class="header-icon theme-toggle" aria-label="Switch to Dark Mode" title="Switch to Dark Mode">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2" />
+                            <path d="M12 20v2" />
+                            <path d="m4.93 4.93 1.41 1.41" />
+                            <path d="m17.66 17.66 1.41 1.41" />
+                            <path d="M2 12h2" />
+                            <path d="M20 12h2" />
+                            <path d="m6.34 17.66-1.41 1.41" />
+                            <path d="m19.07 4.93-1.41 1.41" />
+                        </svg>
+                        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                    </button>
+                </div>
+                <a href="contact.html" class="mobile-menu-booking">Booking Enquiry</a>
+            </div>
         </nav>
 
         <div class="header-actions">
             <div class="header-icons">
-                <button class="header-icon rtl-toggle" aria-label="Toggle RTL">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M10 4v11" />
-                        <path d="M14 4v11" />
-                        <path d="M18 4H10a4 4 0 0 0 0 8h8" />
-                        <path d="M8 19H2" />
-                        <path d="M5 16l-3 3 3 3" />
-                    </svg>
+                <button class="header-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle Right-to-Left Layout">
+                    <span class="rtl-text">RTL</span>
                 </button>
                 <button class="header-icon theme-toggle" aria-label="Switch to Dark Mode" title="Switch to Dark Mode">
                     <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -404,7 +423,7 @@
                     <!-- Member 1 -->
                     <div class="team-card stagger-item">
                         <div class="team-avatar-wrap">
-                            <div class="team-avatar-icon">👨‍🍳</div>
+                            <img src="assets/images/chef_leo_martinez.jpg" alt="Chef Leo Martinez" class="team-avatar-img">
                             <span class="team-badge-tag">Founder</span>
                         </div>
                         <h3 class="team-name">Chef Leo Martinez</h3>
@@ -416,7 +435,7 @@
                     <!-- Member 2 -->
                     <div class="team-card stagger-item">
                         <div class="team-avatar-wrap">
-                            <div class="team-avatar-icon">👩‍🍳</div>
+                            <img src="assets/images/chef_maya_chen.jpg" alt="Chef Maya Chen" class="team-avatar-img">
                             <span class="team-badge-tag">Co-Founder</span>
                         </div>
                         <h3 class="team-name">Chef Maya Chen</h3>
@@ -428,7 +447,7 @@
                     <!-- Member 3 -->
                     <div class="team-card stagger-item">
                         <div class="team-avatar-wrap">
-                            <div class="team-avatar-icon">🚚</div>
+                            <img src="assets/images/sam_reynolds_ops.jpg" alt="Sam Reynolds" class="team-avatar-img">
                             <span class="team-badge-tag">Service Lead</span>
                         </div>
                         <h3 class="team-name">Sam Reynolds</h3>
@@ -552,13 +571,13 @@
         <!-- STORY CLOSING CTA -->
         <section class="cta-banner z-2" style="margin-top: 0;">
             <div class="cta-banner-bg"></div>
-            <div class="stagger-container" style="max-width:850px; margin:0 auto; position:relative; z-index:2;">
+            <div class="stagger-container" style="max-width:850px; margin:0 auto; position:relative; z-index:2; text-align:center;">
                 <span class="section-kicker" style="color:var(--color-primary-light);">Taste The Sizzle In Person</span>
-                <h2 class="stagger-item section-title" style="color:var(--text-invert); margin-top:0.5rem; font-size:clamp(2rem, 4vw, 3rem);">Ready to Taste the Sizzle for Yourself?</h2>
-                <p class="stagger-item section-subtitle" style="color:rgba(255,255,255,0.9); margin-bottom:2.5rem;">Track down our canary yellow food truck at today's city stop, or bring the entire mobile griddle experience directly to your next private party or wedding.</p>
+                <h2 class="stagger-item section-title" style="color:var(--text-invert); margin-top:0.5rem; font-size:clamp(2rem, 4vw, 3rem); text-align:center;">Ready to Taste the Sizzle for Yourself?</h2>
+                <p class="stagger-item section-subtitle" style="color:rgba(255,255,255,0.9); margin-bottom:2.5rem; text-align:center;">Track down our canary yellow food truck at today's city stop, or bring the entire mobile griddle experience directly to your next private party or wedding.</p>
                 <div style="display:flex; gap:1.25rem; justify-content:center; flex-wrap:wrap;">
-                    <a href="home-2.html" class="btn-primary stagger-item" style="font-size:1.1rem; padding:1.1rem 2.5rem; background:#FFFFFF; color:var(--color-primary); box-shadow:0 8px 24px rgba(0,0,0,0.3);">Find Today's Stop</a>
-                    <a href="pricing.html" class="btn-secondary stagger-item" style="font-size:1.05rem; padding:1.1rem 2.2rem; border-color:#FFFFFF; color:#FFFFFF;">Explore Catering Packages</a>
+                    <a href="home-2.html" class="btn-primary stagger-item">Find Today's Stop</a>
+                    <a href="pricing.html" class="btn-secondary stagger-item" style="border-color:#FFFFFF; color:#FFFFFF;">Explore Catering Packages</a>
                 </div>
             </div>
         </section>

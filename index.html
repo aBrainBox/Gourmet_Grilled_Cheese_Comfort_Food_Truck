@@ -61,7 +61,32 @@
             <a href="about.html">Our Story</a>
             <a href="journal.html">Dispatch</a>
             <a href="contact.html">Contact</a>
-            <a href="contact.html" class="mobile-only btn-secondary">Booking Enquiry</a>
+
+            <!-- Mobile Menu Actions (Shown on Mobile, Tab & 1024px) -->
+            <div class="mobile-menu-actions">
+                <div class="mobile-menu-toggles">
+                    <button class="header-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle Right-to-Left Layout">
+                        <span class="rtl-text">RTL</span>
+                    </button>
+                    <button class="header-icon theme-toggle" aria-label="Switch to Dark Mode" title="Switch to Dark Mode">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2" />
+                            <path d="M12 20v2" />
+                            <path d="m4.93 4.93 1.41 1.41" />
+                            <path d="m17.66 17.66 1.41 1.41" />
+                            <path d="M2 12h2" />
+                            <path d="M20 12h2" />
+                            <path d="m6.34 17.66-1.41 1.41" />
+                            <path d="m19.07 4.93-1.41 1.41" />
+                        </svg>
+                        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                    </button>
+                </div>
+                <a href="contact.html" class="mobile-menu-booking">Booking Enquiry</a>
+            </div>
         </nav>
 
         <!-- Right Actions -->
@@ -69,13 +94,7 @@
             <!-- Toggles (Dark + RTL) -->
             <div class="header-icons">
                 <button class="header-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle Right-to-Left Layout">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M10 4v11" />
-                        <path d="M14 4v11" />
-                        <path d="M18 4H10a4 4 0 0 0 0 8h8" />
-                        <path d="M8 19H2" />
-                        <path d="M5 16l-3 3 3 3" />
-                    </svg>
+                    <span class="rtl-text">RTL</span>
                 </button>
                 <button class="header-icon theme-toggle" aria-label="Switch to Dark Mode" title="Switch to Dark Mode">
                     <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -427,7 +446,76 @@
             </div>
         </section>
 
-        <!-- SECTION 2: INTRODUCING THE BRAND & ITS FOOD (STORY & CRAFT) -->
+        <!-- SECTION 2: CUSTOMER TRUST & SOCIAL PROOF -->
+        <section id="customer-trust" class="section-overlap z-2 testimonials-section" style="background:var(--bg-card); padding-top:5.5rem; padding-bottom:5.5rem;">
+            <div class="stagger-container">
+                <div style="max-width: 650px; margin: 0 auto 3rem; text-align:center;">
+                    <span class="section-kicker">Customer Trust &amp; Proof</span>
+                    <h2 class="stagger-item section-title">Loved by Real Melt Fanatics</h2>
+                    <p class="section-subtitle">Over 500+ five-star reviews from food truck rallies, lunchtime regulars, and catered weddings.</p>
+                </div>
+
+                <!-- Trust Stats Bar -->
+                <div class="text-stats stagger-container" style="max-width:960px; margin: 0 auto 4rem; padding: 2rem 1.5rem; background:var(--bg-surface); border-radius:var(--radius-lg); border:1px solid rgba(211,84,0,0.1);">
+                    <div class="stagger-item">
+                        <div class="stat-num">50,000+</div>
+                        <div class="stat-label">Melts Served</div>
+                    </div>
+                    <div class="stagger-item">
+                        <div class="stat-num">4.9 ★</div>
+                        <div class="stat-label">Average Truck Rating</div>
+                    </div>
+                    <div class="stagger-item">
+                        <div class="stat-num">100%</div>
+                        <div class="stat-label">Real Farm Cheeses</div>
+                    </div>
+                    <div class="stagger-item">
+                        <div class="stat-num">6 Hours</div>
+                        <div class="stat-label">Slow Bisque Simmer</div>
+                    </div>
+                </div>
+
+                <div class="testimonial-grid stagger-container">
+                    <div class="testimonial-card stagger-item">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Hands down the best grilled cheese I have ever had in my life. The cheese pull on the Truffle Bacon Gouda is legendary, and dipping it into their tomato soup took me straight back to childhood."</p>
+                        <div class="testimonial-meta">
+                            <img src="assets/images/author_marcus.jpg" alt="Marcus Jenkins" class="author-avatar-img">
+                            <div class="author-info">
+                                <p class="testimonial-author">Marcus Jenkins</p>
+                                <p class="testimonial-product">Truffle Bacon Gouda Combo</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card stagger-item">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"We booked the truck for our 120-person backyard wedding reception and it was the highlight of the night! Guests were cheering for the late-night melt window and the garlic herb tots."</p>
+                        <div class="testimonial-meta">
+                            <img src="assets/images/author_sarah_david.jpg" alt="Sarah &amp; David Cole" class="author-avatar-img">
+                            <div class="author-info">
+                                <p class="testimonial-author">Sarah &amp; David Cole</p>
+                                <p class="testimonial-product">Wedding Catering Package</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card stagger-item">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"The sourdough crust is so buttery and golden crispy, but stays soft on the inside. When the food truck parks near Pioneer Square, our entire office goes down together."</p>
+                        <div class="testimonial-meta">
+                            <img src="assets/images/author_rachel.jpg" alt="Rachel Sterling" class="author-avatar-img">
+                            <div class="author-info">
+                                <p class="testimonial-author">Rachel Sterling</p>
+                                <p class="testimonial-product">Pesto Caprese Sourdough Melt</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: INTRODUCING THE BRAND & ITS FOOD (STORY & CRAFT) -->
         <section id="brand-story" class="section-overlap z-2 paper-texture" style="background:var(--bg-surface);">
             <div class="section-divider-top divider-bg-surface">
                 <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
@@ -444,7 +532,7 @@
                     <p class="about-lead">"We believe comfort food should be unapologetically cheesy, buttery, and nostalgic."</p>
                     <p>Born from a deep love for childhood memories and culinary craftsmanship, our gourmet food truck brings together rustic European breadmaking and artisan American farm cheeses.</p>
                     <p>Every melt is pressed on our cast-iron flat top with sweet cream butter, melted slowly to create that iconic cheese pull, and paired with our 6-hour simmered tomato bisque.</p>
-                    <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:2rem;">
+                    <div class="about-ctas" style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:2rem;">
                         <a href="about.html" class="btn-secondary">Read Full Story</a>
                         <a href="#popular-items" class="btn-primary">See Popular Melts</a>
                     </div>
@@ -592,97 +680,7 @@
             </div>
         </section>
 
-        <!-- SECTION 5: CUSTOMER TRUST & SOCIAL PROOF -->
-        <section id="customer-trust" class="section-overlap z-2 testimonials-section" style="background:var(--bg-card); padding-top:6rem;">
-            <div class="stagger-container">
-                <div style="max-width: 650px; margin: 0 auto 3rem; text-align:center;">
-                    <span class="section-kicker">Customer Trust &amp; Proof</span>
-                    <h2 class="stagger-item section-title">Loved by Real Melt Fanatics</h2>
-                    <p class="section-subtitle">Over 500+ five-star reviews from food truck rallies, lunchtime regulars, and catered weddings.</p>
-                </div>
-
-                <!-- Trust Stats Bar -->
-                <div class="text-stats stagger-container" style="max-width:960px; margin: 0 auto 4rem; padding: 2rem 1.5rem; background:var(--bg-surface); border-radius:var(--radius-lg); border:1px solid rgba(211,84,0,0.1);">
-                    <div class="stagger-item">
-                        <div class="stat-num">50,000+</div>
-                        <div class="stat-label">Melts Served</div>
-                    </div>
-                    <div class="stagger-item">
-                        <div class="stat-num">4.9 ★</div>
-                        <div class="stat-label">Average Truck Rating</div>
-                    </div>
-                    <div class="stagger-item">
-                        <div class="stat-num">100%</div>
-                        <div class="stat-label">Real Farm Cheeses</div>
-                    </div>
-                    <div class="stagger-item">
-                        <div class="stat-num">6 Hours</div>
-                        <div class="stat-label">Slow Bisque Simmer</div>
-                    </div>
-                </div>
-
-                <div class="testimonial-grid stagger-container">
-                    <div class="testimonial-card stagger-item alternate">
-                        <div class="testimonial-stars">★★★★★</div>
-                        <p class="testimonial-text">"Hands down the best grilled cheese I have ever had in my life. The cheese pull on the Truffle Bacon Gouda is legendary, and dipping it into their tomato soup took me straight back to childhood."</p>
-                        <div class="testimonial-meta">
-                            <div class="author-init">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
-                                    <circle cx="12" cy="7" r="4" />
-                                </svg>
-                            </div>
-                            <div class="author-info">
-                                <p class="testimonial-author">Marcus Jenkins</p>
-                                <p class="testimonial-product">Truffle Bacon Gouda Combo</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card stagger-item">
-                        <div class="testimonial-stars">★★★★★</div>
-                        <p class="testimonial-text">"We booked the truck for our 120-person backyard wedding reception and it was the highlight of the night! Guests were cheering for the late-night melt window and the garlic herb tots."</p>
-                        <div class="testimonial-meta">
-                            <div class="author-init">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
-                                    <circle cx="12" cy="7" r="4" />
-                                </svg>
-                            </div>
-                            <div class="author-info">
-                                <p class="testimonial-author">Sarah &amp; David Cole</p>
-                                <p class="testimonial-product">Wedding Catering Package</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card stagger-item alternate">
-                        <div class="testimonial-stars">★★★★★</div>
-                        <p class="testimonial-text">"The sourdough crust is so buttery and golden crispy, but stays soft on the inside. When the food truck parks near Pioneer Square, our entire office goes down together."</p>
-                        <div class="testimonial-meta">
-                            <div class="author-init">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
-                                    <circle cx="12" cy="7" r="4" />
-                                </svg>
-                            </div>
-                            <div class="author-info">
-                                <p class="testimonial-author">Rachel Sterling</p>
-                                <p class="testimonial-product">Pesto Caprese Sourdough Melt</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION 6: WHERE TO FIND US (LIVE TRUCK SCHEDULE & LOCATIONS) -->
+        <!-- SECTION 5: WHERE TO FIND US (LIVE TRUCK SCHEDULE & LOCATIONS) -->
         <section id="truck-schedule" class="section-overlap z-3" style="background:var(--bg-surface); padding-top:5rem;">
             <div class="section-divider-top divider-bg-surface">
                 <svg viewBox="0 0 1200 120" preserveAspectRatio="none">

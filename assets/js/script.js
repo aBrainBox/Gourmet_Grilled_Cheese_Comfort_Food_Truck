@@ -54,20 +54,35 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 3. RTL Toggle
     const rtlToggles = document.querySelectorAll('.rtl-toggle');
+    const updateRtlTogglesUI = (isRtl) => {
+        rtlToggles.forEach(toggle => {
+            const label = toggle.querySelector('.rtl-text');
+            if (label) {
+                label.textContent = isRtl ? 'LTR' : 'RTL';
+            }
+            toggle.setAttribute('aria-label', isRtl ? 'Switch to Left-to-Right layout' : 'Switch to Right-to-Left layout');
+            toggle.setAttribute('title', isRtl ? 'Switch to Left-to-Right layout' : 'Switch to Right-to-Left layout');
+        });
+    };
 
     // Check saved direction
     const savedDir = localStorage.getItem('dir') || 'ltr';
     if (savedDir === 'rtl') {
         root.setAttribute('dir', 'rtl');
+        updateRtlTogglesUI(true);
+    } else {
+        updateRtlTogglesUI(false);
     }
 
     rtlToggles.forEach(toggle => {
         toggle.addEventListener('click', () => {
             const currentDir = root.getAttribute('dir') || 'ltr';
-            const newDir = currentDir === 'rtl' ? 'ltr' : 'rtl';
+            const isRtl = currentDir === 'rtl';
+            const newDir = isRtl ? 'ltr' : 'rtl';
 
             root.setAttribute('dir', newDir);
             localStorage.setItem('dir', newDir);
+            updateRtlTogglesUI(!isRtl);
         });
     });
 
@@ -174,6 +189,61 @@ document.addEventListener('DOMContentLoaded', () => {
                 ? '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Hide Filters'
                 : '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-filter"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg> Show Filters';
         });
+    }
+
+    // 8. Weekly Stops Slider & Auto-Slide (Home 2)
+    const horizContainer = document.querySelector('.horiz-scroll-container');
+    const prevBtn = document.querySelector('.schedule-arrow.prev-btn');
+    const nextBtn = document.querySelector('.schedule-arrow.next-btn');
+
+    if (horizContainer) {
+        const scrollAmount = 320;
+        if (prevBtn) {
+            prevBtn.addEventListener('click', () => {
+                horizContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+            });
+        }
+        if (nextBtn) {
+            nextBtn.addEventListener('click', () => {
+                horizContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+            });
+        }
+
+        // Auto-sliding on smaller screens or tablet
+        let autoSlideTimer = null;
+        let slideDirection = 1;
+
+        const startAutoSlide = () => {
+            if (window.innerWidth <= 1024) {
+                if (autoSlideTimer) clearInterval(autoSlideTimer);
+                autoSlideTimer = setInterval(() => {
+                    const maxScroll = horizContainer.scrollWidth - horizContainer.clientWidth;
+                    if (horizContainer.scrollLeft >= maxScroll - 15) {
+                        slideDirection = -1;
+                    } else if (horizContainer.scrollLeft <= 15) {
+                        slideDirection = 1;
+                    }
+                    horizContainer.scrollBy({ left: slideDirection * 280, behavior: 'smooth' });
+                }, 4000);
+            }
+        };
+
+        const stopAutoSlide = () => {
+            if (autoSlideTimer) {
+                clearInterval(autoSlideTimer);
+                autoSlideTimer = null;
+            }
+        };
+
+        startAutoSlide();
+        window.addEventListener('resize', () => {
+            stopAutoSlide();
+            startAutoSlide();
+        });
+        horizContainer.addEventListener('mouseenter', stopAutoSlide);
+        horizContainer.addEventListener('mouseleave', startAutoSlide);
+        horizContainer.addEventListener('touchstart', stopAutoSlide, { passive: true });
+        horizContainer.addEventListener('touchend', () => setTimeout(startAutoSlide, 2000), { passive: true });
     }
 });
 
